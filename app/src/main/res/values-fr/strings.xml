@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inscription</string>
+    <string name="title_registration">Inscription</string>
+    <string name="label_first_name">Prénom</string>
+    <string name="label_last_name">Nom</string>
+    <string name="label_birthdate">Date de naissance</string>
+    <string name="languages_section_title">Langues</string>
+    <string name="filiere_section_title">Filière</string>
+    <string name="group_section_title">Groupe</string>
+    <string name="display_section_title">Affichage</string>
+    <string name="button_validate">Valider</string>
+    <string name="button_reset">RAZ</string>
+    <string name="button_quit">Quitter</string>
+    <string name="language_arabic">Arabe</string>
+    <string name="language_french">Français</string>
+    <string name="language_english">Anglais</string>
+    <string name="filiere_phy3">Phy3</string>
+    <string name="filiere_chimi3">Chimi3</string>
+    <string name="filiere_glsi3">GLSI3</string>
+    <string name="group_one">Groupe 1</string>
+    <string name="group_two">Groupe 2</string>
+    <string name="group_three">Groupe 3</string>
+    <string name="hint_first_name">Saisir le prénom</string>
+    <string name="hint_last_name">Saisir le nom</string>
+    <string name="hint_birth_day">jj</string>
+    <string name="hint_birth_month">mm</string>
+    <string name="hint_birth_year">aaaa</string>
+    <string name="summary_template">%1$s%n%2$s%n%3$s%n%4$s%n%5$s%n%6$s</string>
+    <string name="summary_line_first_name">Prénom : %1$s</string>
+    <string name="summary_line_last_name">Nom : %1$s</string>
+    <string name="summary_line_birthdate">Date de naissance : %1$s</string>
+    <string name="summary_line_languages">Langues : %1$s</string>
+    <string name="summary_line_filiere">Filière : %1$s</string>
+    <string name="summary_line_group">Groupe : %1$s</string>
+    <string name="summary_no_value">-</string>
+    <string name="summary_no_language">Aucune langue sélectionnée</string>
+    <string name="summary_no_selection">-</string>
+    <string name="summary_date_format">%1$s/%2$s/%3$s</string>
+</resources>

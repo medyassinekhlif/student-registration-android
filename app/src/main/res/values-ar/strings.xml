@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التسجيل</string>
+    <string name="title_registration">التسجيل</string>
+    <string name="label_first_name">الاسم الشخصي</string>
+    <string name="label_last_name">الاسم العائلي</string>
+    <string name="label_birthdate">تاريخ الميلاد</string>
+    <string name="languages_section_title">اللغات</string>
+    <string name="filiere_section_title">الشعبة</string>
+    <string name="group_section_title">الفوج</string>
+    <string name="display_section_title">الملخص</string>
+    <string name="button_validate">تأكيد</string>
+    <string name="button_reset">إعادة</string>
+    <string name="button_quit">خروج</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_french">الفرنسية</string>
+    <string name="language_english">الإنجليزية</string>
+    <string name="filiere_phy3">Phy3</string>
+    <string name="filiere_chimi3">Chimi3</string>
+    <string name="filiere_glsi3">GLSI3</string>
+    <string name="group_one">الفوج 1</string>
+    <string name="group_two">الفوج 2</string>
+    <string name="group_three">الفوج 3</string>
+    <string name="hint_first_name">أدخل الاسم الشخصي</string>
+    <string name="hint_last_name">أدخل الاسم العائلي</string>
+    <string name="hint_birth_day">اليوم</string>
+    <string name="hint_birth_month">الشهر</string>
+    <string name="hint_birth_year">السنة</string>
+    <string name="summary_template">%1$s%n%2$s%n%3$s%n%4$s%n%5$s%n%6$s</string>
+    <string name="summary_line_first_name">الاسم الشخصي: %1$s</string>
+    <string name="summary_line_last_name">الاسم العائلي: %1$s</string>
+    <string name="summary_line_birthdate">تاريخ الميلاد: %1$s</string>
+    <string name="summary_line_languages">اللغات: %1$s</string>
+    <string name="summary_line_filiere">الشعبة: %1$s</string>
+    <string name="summary_line_group">الفوج: %1$s</string>
+    <string name="summary_no_value">-</string>
+    <string name="summary_no_language">لم يتم اختيار أي لغة</string>
+    <string name="summary_no_selection">-</string>
+    <string name="summary_date_format">%1$s/%2$s/%3$s</string>
+</resources>
