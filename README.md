@@ -45,7 +45,7 @@ Une application Android de formulaire d'inscription pour étudiants, développé
 
 4. **Exécuter l'application**
    - Connectez un appareil Android ou lancez un émulateur
-   - Cliquez sur le bouton "Run" (▶️) ou utilisez `Shift + F10`
+   - Cliquez sur le bouton "Run" ou utilisez `Shift + F10`
 
 ## Utilisation
 
